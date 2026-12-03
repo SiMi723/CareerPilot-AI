@@ -1,0 +1,681 @@
+{
+  "generated_at": "2026-12-03T05:48:50.705896Z",
+  "is_benchmark_data": true,
+  "dataset_size_jobs": 126,
+  "dataset_size_queries": 9,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "retrieval_comparison": [
+    {
+      "method": "keyword",
+      "precision_at_5": 0.5556,
+      "precision_at_10": 0.5333,
+      "recall_at_5": 0.3265,
+      "recall_at_10": 0.6235,
+      "ndcg_at_5": 0.7018,
+      "ndcg_at_10": 0.7241,
+      "mrr": 0.8519
+    },
+    {
+      "method": "semantic",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "recall_at_5": 0.3553,
+      "recall_at_10": 0.5884,
+      "ndcg_at_5": 0.6932,
+      "ndcg_at_10": 0.7186,
+      "mrr": 0.8556
+    },
+    {
+      "method": "hybrid",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "recall_at_5": 0.3581,
+      "recall_at_10": 0.5856,
+      "ndcg_at_5": 0.7242,
+      "ndcg_at_10": 0.7274,
+      "mrr": 0.8556
+    }
+  ],
+  "explanation_evaluation": {
+    "total_evaluated": 18,
+    "groundedness_rate": 1.0,
+    "correctness_rate": 1.0,
+    "completeness_rate": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "details": [
+      {
+        "job_external_id": "DEMO-JOB-031",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-032",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-028",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-016",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-099",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-100",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-056",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-055",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-061",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-062",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-075",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-076",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-091",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-092",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-114",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-113",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-001",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      },
+      {
+        "job_external_id": "DEMO-JOB-002",
+        "grounded": true,
+        "correct": true,
+        "complete": true,
+        "unsupported_claim": false
+      }
+    ]
+  },
+  "query_results": [
+    {
+      "query_key": "q_ai_rag_intern",
+      "query_text": "AI engineering internship building LLM agents, RAG pipelines, and FastAPI backends in Python",
+      "category": "AI Engineering",
+      "relevant_count": 11,
+      "keyword_top5_ids": [
+        "DEMO-JOB-030",
+        "DEMO-JOB-031",
+        "DEMO-JOB-029",
+        "DEMO-JOB-032",
+        "DEMO-JOB-119"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-031",
+        "DEMO-JOB-032",
+        "DEMO-JOB-120",
+        "DEMO-JOB-119",
+        "DEMO-JOB-034"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-031",
+        "DEMO-JOB-032",
+        "DEMO-JOB-119",
+        "DEMO-JOB-120",
+        "DEMO-JOB-029"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.7,
+          "recall_at_5": 0.3636,
+          "recall_at_10": 0.6364,
+          "ndcg_at_5": 0.9392,
+          "ndcg_at_10": 0.9156,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.2727,
+          "recall_at_10": 0.5455,
+          "ndcg_at_5": 0.6588,
+          "ndcg_at_10": 0.7924,
+          "mrr": 1.0
+        },
+        "hybrid": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.2727,
+          "recall_at_10": 0.5455,
+          "ndcg_at_5": 0.7398,
+          "ndcg_at_10": 0.8121,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "query_key": "q_backend_fastapi",
+      "query_text": "Entry level Python FastAPI backend developer working with PostgreSQL, pgvector, and Docker",
+      "category": "Backend Development",
+      "relevant_count": 8,
+      "keyword_top5_ids": [
+        "DEMO-JOB-027",
+        "DEMO-JOB-028",
+        "DEMO-JOB-015",
+        "DEMO-JOB-016",
+        "DEMO-JOB-017"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-016",
+        "DEMO-JOB-015",
+        "DEMO-JOB-028",
+        "DEMO-JOB-017",
+        "DEMO-JOB-027"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-028",
+        "DEMO-JOB-016",
+        "DEMO-JOB-027",
+        "DEMO-JOB-015",
+        "DEMO-JOB-017"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.375,
+          "recall_at_10": 0.625,
+          "ndcg_at_5": 0.4831,
+          "ndcg_at_10": 0.5708,
+          "mrr": 0.3333
+        },
+        "semantic": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.375,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.7559,
+          "ndcg_at_10": 0.7527,
+          "mrr": 1.0
+        },
+        "hybrid": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.375,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.5311,
+          "ndcg_at_10": 0.5714,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "query_key": "q_nlp_semantic",
+      "query_text": "NLP engineer working on sentence transformers, dense embeddings, Hugging Face, and semantic retrieval",
+      "category": "NLP Engineering",
+      "relevant_count": 10,
+      "keyword_top5_ids": [
+        "DEMO-JOB-099",
+        "DEMO-JOB-100",
+        "DEMO-JOB-112",
+        "DEMO-JOB-111",
+        "DEMO-JOB-107"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-099",
+        "DEMO-JOB-100",
+        "DEMO-JOB-107",
+        "DEMO-JOB-108",
+        "DEMO-JOB-102"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-099",
+        "DEMO-JOB-100",
+        "DEMO-JOB-107",
+        "DEMO-JOB-108",
+        "DEMO-JOB-111"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.2,
+          "recall_at_10": 0.6,
+          "ndcg_at_5": 0.7428,
+          "ndcg_at_10": 0.7292,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.3,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.8183,
+          "ndcg_at_10": 0.7649,
+          "mrr": 1.0
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.2,
+          "recall_at_10": 0.6,
+          "ndcg_at_5": 0.7428,
+          "ndcg_at_10": 0.7976,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "query_key": "q_ml_recsys",
+      "query_text": "Machine learning engineer focused on recommendation systems, ranking models, and PyTorch",
+      "category": "Machine Learning",
+      "relevant_count": 8,
+      "keyword_top5_ids": [
+        "DEMO-JOB-056",
+        "DEMO-JOB-055",
+        "DEMO-JOB-043",
+        "DEMO-JOB-044",
+        "DEMO-JOB-123"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-056",
+        "DEMO-JOB-055",
+        "DEMO-JOB-124",
+        "DEMO-JOB-123",
+        "DEMO-JOB-044"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-056",
+        "DEMO-JOB-055",
+        "DEMO-JOB-124",
+        "DEMO-JOB-123",
+        "DEMO-JOB-044"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.25,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.4239,
+          "ndcg_at_10": 0.4507,
+          "mrr": 0.3333
+        },
+        "semantic": {
+          "precision_at_5": 0.2,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.125,
+          "recall_at_10": 0.75,
+          "ndcg_at_5": 0.1762,
+          "ndcg_at_10": 0.4851,
+          "mrr": 0.2
+        },
+        "hybrid": {
+          "precision_at_5": 0.2,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.125,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.1762,
+          "ndcg_at_10": 0.3888,
+          "mrr": 0.2
+        }
+      }
+    },
+    {
+      "query_key": "q_data_science_grad",
+      "query_text": "Junior data scientist for statistical modeling, forecasting, pandas, and scikit-learn",
+      "category": "Data Science",
+      "relevant_count": 8,
+      "keyword_top5_ids": [
+        "DEMO-JOB-062",
+        "DEMO-JOB-061",
+        "DEMO-JOB-058",
+        "DEMO-JOB-057",
+        "DEMO-JOB-068"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-061",
+        "DEMO-JOB-062",
+        "DEMO-JOB-057",
+        "DEMO-JOB-071",
+        "DEMO-JOB-065"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-061",
+        "DEMO-JOB-062",
+        "DEMO-JOB-057",
+        "DEMO-JOB-058",
+        "DEMO-JOB-068"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.8688,
+          "ndcg_at_10": 0.715,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.375,
+          "recall_at_10": 0.625,
+          "ndcg_at_5": 0.7227,
+          "ndcg_at_10": 0.7759,
+          "mrr": 1.0
+        },
+        "hybrid": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.625,
+          "ndcg_at_5": 0.8688,
+          "ndcg_at_10": 0.799,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "query_key": "q_data_analytics_sql",
+      "query_text": "Data analytics engineer with SQL, dbt, Snowflake, and business intelligence dashboards",
+      "category": "Data Analytics",
+      "relevant_count": 8,
+      "keyword_top5_ids": [
+        "DEMO-JOB-076",
+        "DEMO-JOB-075",
+        "DEMO-JOB-084",
+        "DEMO-JOB-083",
+        "DEMO-JOB-071"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-084",
+        "DEMO-JOB-072",
+        "DEMO-JOB-083",
+        "DEMO-JOB-075",
+        "DEMO-JOB-076"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-075",
+        "DEMO-JOB-076",
+        "DEMO-JOB-072",
+        "DEMO-JOB-071",
+        "DEMO-JOB-084"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.375,
+          "recall_at_10": 0.75,
+          "ndcg_at_5": 0.8183,
+          "ndcg_at_10": 0.8385,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.375,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.4955,
+          "ndcg_at_10": 0.4724,
+          "mrr": 0.5
+        },
+        "hybrid": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.625,
+          "ndcg_at_5": 0.9245,
+          "ndcg_at_10": 0.82,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "query_key": "q_product_analytics",
+      "query_text": "Associate product analyst running A/B testing experiments, funnel analysis, and user retention metrics",
+      "category": "Product Analytics",
+      "relevant_count": 8,
+      "keyword_top5_ids": [
+        "DEMO-JOB-091",
+        "DEMO-JOB-092",
+        "DEMO-JOB-094",
+        "DEMO-JOB-090",
+        "DEMO-JOB-093"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-091",
+        "DEMO-JOB-092",
+        "DEMO-JOB-086",
+        "DEMO-JOB-085",
+        "DEMO-JOB-094"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-091",
+        "DEMO-JOB-092",
+        "DEMO-JOB-086",
+        "DEMO-JOB-085",
+        "DEMO-JOB-094"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.375,
+          "recall_at_10": 0.75,
+          "ndcg_at_5": 0.6992,
+          "ndcg_at_10": 0.7757,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.7,
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.875,
+          "ndcg_at_5": 0.8688,
+          "ndcg_at_10": 0.891,
+          "mrr": 1.0
+        },
+        "hybrid": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.75,
+          "ndcg_at_5": 0.8688,
+          "ndcg_at_10": 0.812,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "query_key": "q_research_intern",
+      "query_text": "Research internship on information retrieval, RAG grounding, alignment, and deep learning with PyTorch",
+      "category": "Research Internships",
+      "relevant_count": 8,
+      "keyword_top5_ids": [
+        "DEMO-JOB-113",
+        "DEMO-JOB-114",
+        "DEMO-JOB-123",
+        "DEMO-JOB-124",
+        "DEMO-JOB-055"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-114",
+        "DEMO-JOB-113",
+        "DEMO-JOB-118",
+        "DEMO-JOB-117",
+        "DEMO-JOB-116"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-114",
+        "DEMO-JOB-113",
+        "DEMO-JOB-118",
+        "DEMO-JOB-124",
+        "DEMO-JOB-117"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.25,
+          "recall_at_10": 0.75,
+          "ndcg_at_5": 0.598,
+          "ndcg_at_10": 0.7944,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.625,
+          "recall_at_10": 0.75,
+          "ndcg_at_5": 1.0,
+          "ndcg_at_10": 0.912,
+          "mrr": 1.0
+        },
+        "hybrid": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.7,
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.875,
+          "ndcg_at_5": 0.9231,
+          "ndcg_at_10": 0.9245,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "query_key": "q_swe_fullstack",
+      "query_text": "Full stack software engineer building Next.js, TypeScript, React, and Python PostgreSQL web apps",
+      "category": "Software Engineering",
+      "relevant_count": 8,
+      "keyword_top5_ids": [
+        "DEMO-JOB-001",
+        "DEMO-JOB-002",
+        "DEMO-JOB-009",
+        "DEMO-JOB-010",
+        "DEMO-JOB-011"
+      ],
+      "semantic_top5_ids": [
+        "DEMO-JOB-001",
+        "DEMO-JOB-002",
+        "DEMO-JOB-025",
+        "DEMO-JOB-009",
+        "DEMO-JOB-026"
+      ],
+      "hybrid_top5_ids": [
+        "DEMO-JOB-001",
+        "DEMO-JOB-002",
+        "DEMO-JOB-009",
+        "DEMO-JOB-010",
+        "DEMO-JOB-012"
+      ],
+      "per_method": {
+        "keyword": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.25,
+          "recall_at_10": 0.5,
+          "ndcg_at_5": 0.7428,
+          "ndcg_at_10": 0.7269,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.2,
+          "recall_at_5": 0.25,
+          "recall_at_10": 0.25,
+          "ndcg_at_5": 0.7428,
+          "ndcg_at_10": 0.621,
+          "mrr": 1.0
+        },
+        "hybrid": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.2,
+          "recall_at_5": 0.25,
+          "recall_at_10": 0.25,
+          "ndcg_at_5": 0.7428,
+          "ndcg_at_10": 0.621,
+          "mrr": 1.0
+        }
+      }
+    }
+  ],
+  "notes": "Offline benchmark evaluated on labelled demo queries and demo jobs. Metrics are computed deterministically from actual retrieval outputs."
+}
